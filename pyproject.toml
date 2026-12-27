@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apple-vs-blackwell-bench"
+version = "0.1.0"
+description = "Reproducible LLM inference, GEMM roofline, memory-bandwidth utilization, and matched-boundary power benchmarks comparing Apple Silicon (M4 Max, M5 Pro) and NVIDIA Blackwell (RTX 5080, RTX 5090)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  { name = "yacineboop" }
+]
+keywords = [
+  "benchmark",
+  "llm",
+  "apple-silicon",
+  "blackwell",
+  "mlx",
+  "metal",
+  "cuda",
+  "nvfp4",
+  "mxfp8",
+  "mxfp4",
+  "roofline",
+  "energy-per-token",
+  "qwen3",
+]
+dependencies = [
+  "numpy>=1.26.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yacineboop/apple-vs-blackwell-bench"
+Repository = "https://github.com/yacineboop/apple-vs-blackwell-bench"
+Issues = "https://github.com/yacineboop/apple-vs-blackwell-bench/issues"
+
+[project.optional-dependencies]
+apple = [
+  "mlx>=0.32.0",
+  "mlx-lm>=0.20.0",
+  "mlx-nvfp4 @ git+https://github.com/yacineboop/mlx-nvfp4.git",
+  "mlx-fast-kernels @ git+https://github.com/yacineboop/mlx-fast-kernels.git",
+]
+cuda = [
+  "torch>=2.6.0",
+  "triton>=3.2.0",
+]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[tool.setuptools]
+py-modules = ["apple_benchmark", "cuda_benchmark"]
+
+[tool.setuptools.exclude-package-data]
+"*" = ["._*", "**/._*"]

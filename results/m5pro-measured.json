@@ -1,0 +1,1394 @@
+{
+  "machine": "Apple Mac mini (M5 Pro, 48 GiB)",
+  "hardware": "Apple M5 Pro (15-core CPU, 16-core Apple10 GPU, 48 GiB Unified LPDDR5X, 307.2 GB/s theoretical peak BW)",
+  "theoretical_peak_bw_gbps": 307.2,
+  "started_utc": "2026-12-25T22:02:18.968276+00:00",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "metal_device": {
+    "resource_limit": 499000,
+    "max_buffer_length": 30150672384,
+    "architecture": "applegpu_g17s",
+    "memory_size": 51539607552,
+    "max_recommended_working_set_size": 40200896512,
+    "device_name": "Apple M5 Pro"
+  },
+  "power_mode": {
+    "powermode": 2
+  },
+  "versions": {
+    "mlx": "0.33.0",
+    "mlx-metal": "0.33.0",
+    "numpy": "2.5.5"
+  },
+  "metal4_tensorops": {
+    "available": true,
+    "name": "Apple M5 Pro",
+    "metal4": true,
+    "apple9": true,
+    "apple10": true,
+    "built": true,
+    "shader_bundle": "metal4_mpp_tensor_ops"
+  },
+  "apple10_mpp_tensorops_vs_mlx_nax_matmul": [
+    {
+      "mode": "mxfp8",
+      "M": 1,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 3e-05,
+      "mlx_qmm_nax_ms": 0.81,
+      "mlx_qmm_nax_tflops": 0.04,
+      "mpp_w_only_ms": 0.859,
+      "mpp_w_only_tflops": 0.04,
+      "mpp_qq_ms": 0.833,
+      "mpp_qq_tflops": 0.04,
+      "mlx_qqmm_nax_ms": 0.79,
+      "mlx_qqmm_nax_tflops": 0.04
+    },
+    {
+      "mode": "mxfp8",
+      "M": 16,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1.4e-05,
+      "mlx_qmm_nax_ms": 0.249,
+      "mlx_qmm_nax_tflops": 2.16,
+      "mpp_w_only_ms": 0.265,
+      "mpp_w_only_tflops": 2.03,
+      "mpp_qq_ms": 0.454,
+      "mpp_qq_tflops": 1.18,
+      "mlx_qqmm_nax_ms": 0.281,
+      "mlx_qqmm_nax_tflops": 1.91
+    },
+    {
+      "mode": "mxfp8",
+      "M": 64,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1.4e-05,
+      "mlx_qmm_nax_ms": 0.304,
+      "mlx_qmm_nax_tflops": 7.07,
+      "mpp_w_only_ms": 0.371,
+      "mpp_w_only_tflops": 5.78,
+      "mpp_qq_ms": 0.36,
+      "mpp_qq_tflops": 5.96,
+      "mlx_qqmm_nax_ms": 0.282,
+      "mlx_qqmm_nax_tflops": 7.62
+    },
+    {
+      "mode": "mxfp8",
+      "M": 128,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1.6e-05,
+      "mlx_qmm_nax_ms": 0.503,
+      "mlx_qmm_nax_tflops": 8.53,
+      "mpp_w_only_ms": 0.448,
+      "mpp_w_only_tflops": 9.6,
+      "mpp_qq_ms": 0.499,
+      "mpp_qq_tflops": 8.61,
+      "mlx_qqmm_nax_ms": 0.374,
+      "mlx_qqmm_nax_tflops": 11.48
+    },
+    {
+      "mode": "mxfp8",
+      "M": 512,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1.6e-05,
+      "mlx_qmm_nax_ms": 0.874,
+      "mlx_qmm_nax_tflops": 19.66,
+      "mpp_w_only_ms": 1.255,
+      "mpp_w_only_tflops": 13.69,
+      "mpp_qq_ms": 1.531,
+      "mpp_qq_tflops": 11.22,
+      "mlx_qqmm_nax_ms": 1.027,
+      "mlx_qqmm_nax_tflops": 16.72
+    },
+    {
+      "mode": "mxfp8",
+      "M": 2048,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1.6e-05,
+      "mlx_qmm_nax_ms": 3.731,
+      "mlx_qmm_nax_tflops": 18.42,
+      "mpp_w_only_ms": 5.385,
+      "mpp_w_only_tflops": 12.76,
+      "mpp_qq_ms": 6.461,
+      "mpp_qq_tflops": 10.64,
+      "mlx_qqmm_nax_ms": 3.89,
+      "mlx_qqmm_nax_tflops": 17.66
+    },
+    {
+      "mode": "mxfp4",
+      "M": 1,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 2.1e-05,
+      "mlx_qmm_nax_ms": 0.201,
+      "mlx_qmm_nax_tflops": 0.17,
+      "mpp_w_only_ms": 0.231,
+      "mpp_w_only_tflops": 0.15,
+      "mpp_qq_ms": 0.266,
+      "mpp_qq_tflops": 0.13,
+      "mlx_qqmm_nax_ms": 0.199,
+      "mlx_qqmm_nax_tflops": 0.17
+    },
+    {
+      "mode": "mxfp4",
+      "M": 16,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 5e-06,
+      "mlx_qmm_nax_ms": 0.232,
+      "mlx_qmm_nax_tflops": 2.31,
+      "mpp_w_only_ms": 0.269,
+      "mpp_w_only_tflops": 1.99,
+      "mpp_qq_ms": 0.371,
+      "mpp_qq_tflops": 1.45,
+      "mlx_qqmm_nax_ms": 0.238,
+      "mlx_qqmm_nax_tflops": 2.25
+    },
+    {
+      "mode": "mxfp4",
+      "M": 64,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 9e-06,
+      "mlx_qmm_nax_ms": 0.286,
+      "mlx_qmm_nax_tflops": 7.52,
+      "mpp_w_only_ms": 0.345,
+      "mpp_w_only_tflops": 6.23,
+      "mpp_qq_ms": 0.421,
+      "mpp_qq_tflops": 5.1,
+      "mlx_qqmm_nax_ms": 0.299,
+      "mlx_qqmm_nax_tflops": 7.19
+    },
+    {
+      "mode": "mxfp4",
+      "M": 128,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 7e-06,
+      "mlx_qmm_nax_ms": 0.367,
+      "mlx_qmm_nax_tflops": 11.71,
+      "mpp_w_only_ms": 0.506,
+      "mpp_w_only_tflops": 8.49,
+      "mpp_qq_ms": 0.63,
+      "mpp_qq_tflops": 6.82,
+      "mlx_qqmm_nax_ms": 0.391,
+      "mlx_qqmm_nax_tflops": 10.99
+    },
+    {
+      "mode": "mxfp4",
+      "M": 512,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 7e-06,
+      "mlx_qmm_nax_ms": 0.928,
+      "mlx_qmm_nax_tflops": 18.51,
+      "mpp_w_only_ms": 1.576,
+      "mpp_w_only_tflops": 10.9,
+      "mpp_qq_ms": 1.923,
+      "mpp_qq_tflops": 8.93,
+      "mlx_qqmm_nax_ms": 1.021,
+      "mlx_qqmm_nax_tflops": 16.83
+    },
+    {
+      "mode": "mxfp4",
+      "M": 2048,
+      "N": 4096,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 7e-06,
+      "mlx_qmm_nax_ms": 3.512,
+      "mlx_qmm_nax_tflops": 19.57,
+      "mpp_w_only_ms": 6.087,
+      "mpp_w_only_tflops": 11.29,
+      "mpp_qq_ms": 7.737,
+      "mpp_qq_tflops": 8.88,
+      "mlx_qqmm_nax_ms": 3.702,
+      "mlx_qqmm_nax_tflops": 18.56
+    },
+    {
+      "mode": "mxfp8",
+      "M": 1,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 6e-06,
+      "mlx_qmm_nax_ms": 0.357,
+      "mlx_qmm_nax_tflops": 0.28,
+      "mpp_w_only_ms": 0.417,
+      "mpp_w_only_tflops": 0.24,
+      "mpp_qq_ms": 0.435,
+      "mpp_qq_tflops": 0.23,
+      "mlx_qqmm_nax_ms": 0.366,
+      "mlx_qqmm_nax_tflops": 0.27
+    },
+    {
+      "mode": "mxfp8",
+      "M": 16,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1.2e-05,
+      "mlx_qmm_nax_ms": 0.376,
+      "mlx_qmm_nax_tflops": 4.28,
+      "mpp_w_only_ms": 0.464,
+      "mpp_w_only_tflops": 3.47,
+      "mpp_qq_ms": 0.496,
+      "mpp_qq_tflops": 3.25,
+      "mlx_qqmm_nax_ms": 0.451,
+      "mlx_qqmm_nax_tflops": 3.57
+    },
+    {
+      "mode": "mxfp8",
+      "M": 64,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1.7e-05,
+      "mlx_qmm_nax_ms": 0.618,
+      "mlx_qmm_nax_tflops": 10.42,
+      "mpp_w_only_ms": 0.614,
+      "mpp_w_only_tflops": 10.5,
+      "mpp_qq_ms": 0.688,
+      "mpp_qq_tflops": 9.37,
+      "mlx_qqmm_nax_ms": 0.528,
+      "mlx_qqmm_nax_tflops": 12.19
+    },
+    {
+      "mode": "mxfp8",
+      "M": 128,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1.6e-05,
+      "mlx_qmm_nax_ms": 0.728,
+      "mlx_qmm_nax_tflops": 17.7,
+      "mpp_w_only_ms": 1.063,
+      "mpp_w_only_tflops": 12.12,
+      "mpp_qq_ms": 1.269,
+      "mpp_qq_tflops": 10.15,
+      "mlx_qqmm_nax_ms": 0.817,
+      "mlx_qqmm_nax_tflops": 15.78
+    },
+    {
+      "mode": "mxfp8",
+      "M": 512,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1.6e-05,
+      "mlx_qmm_nax_ms": 2.743,
+      "mlx_qmm_nax_tflops": 18.79,
+      "mpp_w_only_ms": 4.202,
+      "mpp_w_only_tflops": 12.27,
+      "mpp_qq_ms": 4.843,
+      "mpp_qq_tflops": 10.64,
+      "mlx_qqmm_nax_ms": 2.974,
+      "mlx_qqmm_nax_tflops": 17.33
+    },
+    {
+      "mode": "mxfp8",
+      "M": 2048,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1.6e-05,
+      "mlx_qmm_nax_ms": 11.304,
+      "mlx_qmm_nax_tflops": 18.24,
+      "mpp_w_only_ms": 17.111,
+      "mpp_w_only_tflops": 12.05,
+      "mpp_qq_ms": 19.439,
+      "mpp_qq_tflops": 10.61,
+      "mlx_qqmm_nax_ms": 11.439,
+      "mlx_qqmm_nax_tflops": 18.02
+    },
+    {
+      "mode": "mxfp4",
+      "M": 1,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1e-05,
+      "mlx_qmm_nax_ms": 0.279,
+      "mlx_qmm_nax_tflops": 0.36,
+      "mpp_w_only_ms": 0.421,
+      "mpp_w_only_tflops": 0.24,
+      "mpp_qq_ms": 0.394,
+      "mpp_qq_tflops": 0.26,
+      "mlx_qqmm_nax_ms": 0.257,
+      "mlx_qqmm_nax_tflops": 0.39
+    },
+    {
+      "mode": "mxfp4",
+      "M": 16,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 1e-05,
+      "mlx_qmm_nax_ms": 0.321,
+      "mlx_qmm_nax_tflops": 5.02,
+      "mpp_w_only_ms": 0.471,
+      "mpp_w_only_tflops": 3.42,
+      "mpp_qq_ms": 0.612,
+      "mpp_qq_tflops": 2.63,
+      "mlx_qqmm_nax_ms": 0.339,
+      "mlx_qqmm_nax_tflops": 4.75
+    },
+    {
+      "mode": "mxfp4",
+      "M": 64,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 8e-06,
+      "mlx_qmm_nax_ms": 0.497,
+      "mlx_qmm_nax_tflops": 12.96,
+      "mpp_w_only_ms": 0.694,
+      "mpp_w_only_tflops": 9.28,
+      "mpp_qq_ms": 0.873,
+      "mpp_qq_tflops": 7.38,
+      "mlx_qqmm_nax_ms": 0.519,
+      "mlx_qqmm_nax_tflops": 12.42
+    },
+    {
+      "mode": "mxfp4",
+      "M": 128,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 8e-06,
+      "mlx_qmm_nax_ms": 0.804,
+      "mlx_qmm_nax_tflops": 16.02,
+      "mpp_w_only_ms": 1.212,
+      "mpp_w_only_tflops": 10.63,
+      "mpp_qq_ms": 1.563,
+      "mpp_qq_tflops": 8.24,
+      "mlx_qqmm_nax_ms": 0.812,
+      "mlx_qqmm_nax_tflops": 15.87
+    },
+    {
+      "mode": "mxfp4",
+      "M": 512,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 8e-06,
+      "mlx_qmm_nax_ms": 2.686,
+      "mlx_qmm_nax_tflops": 19.19,
+      "mpp_w_only_ms": 4.626,
+      "mpp_w_only_tflops": 11.14,
+      "mpp_qq_ms": 5.94,
+      "mpp_qq_tflops": 8.68,
+      "mlx_qqmm_nax_ms": 2.756,
+      "mlx_qqmm_nax_tflops": 18.7
+    },
+    {
+      "mode": "mxfp4",
+      "M": 2048,
+      "N": 12288,
+      "K": 4096,
+      "mpp_vs_qmm_rel_l2": 7e-06,
+      "mlx_qmm_nax_ms": 11.072,
+      "mlx_qmm_nax_tflops": 18.62,
+      "mpp_w_only_ms": 18.852,
+      "mpp_w_only_tflops": 10.94,
+      "mpp_qq_ms": 22.891,
+      "mpp_qq_tflops": 9.01,
+      "mlx_qqmm_nax_ms": 10.68,
+      "mlx_qqmm_nax_tflops": 19.3
+    }
+  ],
+  "microbenchmarks": {
+    "metal4_tensorops": {
+      "available": true,
+      "name": "Apple M5 Pro",
+      "metal4": true,
+      "apple9": true,
+      "apple10": true,
+      "built": true,
+      "shader_bundle": "metal4_mpp_tensor_ops"
+    },
+    "quantize": [
+      {
+        "mode": "mxfp8",
+        "shape": [
+          12288,
+          4096
+        ],
+        "mlx_ms": 1.705,
+        "mlx_gbps": 89.5,
+        "fast_ms": 0.614,
+        "fast_gbps": 248.5,
+        "speedup_vs_mlx": 2.78
+      },
+      {
+        "mode": "mxfp4",
+        "shape": [
+          12288,
+          4096
+        ],
+        "mlx_ms": 1.808,
+        "mlx_gbps": 70.5,
+        "fast_ms": 0.513,
+        "fast_gbps": 248.3,
+        "speedup_vs_mlx": 3.52
+      },
+      {
+        "mode": "nvfp4",
+        "shape": [
+          12288,
+          4096
+        ],
+        "mlx_ms": 1.437,
+        "mlx_gbps": 89.7,
+        "fast_ms": 0.502,
+        "fast_gbps": 256.8,
+        "speedup_vs_mlx": 2.86
+      },
+      {
+        "mode": "nvfp4_twostage",
+        "shape": [
+          12288,
+          4096
+        ],
+        "mlx_ms": 2.832,
+        "mlx_gbps": 45.5,
+        "fast_ms": 0.977,
+        "fast_gbps": 132.0,
+        "speedup_vs_mlx": 2.9
+      }
+    ],
+    "fake_quantize": [
+      {
+        "mode": "mxfp8",
+        "shape": [
+          12288,
+          4096
+        ],
+        "mlx_2pass_ms": 2.467,
+        "fast_1pass_ms": 0.845,
+        "fast_gbps": 238.3,
+        "speedup_vs_2pass": 2.92
+      },
+      {
+        "mode": "mxfp4",
+        "shape": [
+          12288,
+          4096
+        ],
+        "mlx_2pass_ms": 2.31,
+        "fast_1pass_ms": 0.777,
+        "fast_gbps": 259.0,
+        "speedup_vs_2pass": 2.97
+      },
+      {
+        "mode": "nvfp4",
+        "shape": [
+          12288,
+          4096
+        ],
+        "mlx_2pass_ms": 1.947,
+        "fast_1pass_ms": 0.812,
+        "fast_gbps": 248.0,
+        "speedup_vs_2pass": 2.4
+      },
+      {
+        "mode": "nvfp4_twostage",
+        "shape": [
+          12288,
+          4096
+        ],
+        "mlx_2pass_ms": 3.467,
+        "fast_1pass_ms": 1.296,
+        "fast_gbps": 155.3,
+        "speedup_vs_2pass": 2.67
+      }
+    ],
+    "fused_swiglu": [
+      {
+        "mode": "mxfp8",
+        "shape": [
+          12288,
+          4096
+        ],
+        "stock_ms": 0.459,
+        "fused_ms": 0.456,
+        "sustained_gbps": 227.8,
+        "speedup_vs_stock": 1.01
+      },
+      {
+        "mode": "mxfp4",
+        "shape": [
+          12288,
+          4096
+        ],
+        "stock_ms": 0.259,
+        "fused_ms": 0.257,
+        "sustained_gbps": 208.0,
+        "speedup_vs_stock": 1.01
+      },
+      {
+        "mode": "nvfp4",
+        "shape": [
+          12288,
+          4096
+        ],
+        "stock_ms": 0.256,
+        "fused_ms": 0.244,
+        "sustained_gbps": 232.5,
+        "speedup_vs_stock": 1.05
+      },
+      {
+        "mode": "nvfp4_twostage",
+        "shape": [
+          12288,
+          4096
+        ],
+        "stock_ms": 0.221,
+        "fused_ms": 0.217,
+        "sustained_gbps": 260.7,
+        "speedup_vs_stock": 1.02
+      }
+    ]
+  },
+  "gpt_98m": {
+    "fp32": {
+      "stored_weight_mib": 375.07,
+      "relative_rms_logit_error_vs_fp32": 0.0,
+      "prefill_512": {
+        "samples_s": [
+          0.0070342496037483215,
+          0.006917666643857956,
+          0.006899666972458363,
+          0.006875999271869659,
+          0.006907542236149311,
+          0.006875417195260525,
+          0.006943957880139351,
+          0.006900416687130928,
+          0.006990707479417324,
+          0.006946874782443047
+        ],
+        "n": 10,
+        "median_ms": 6.9126044400036335,
+        "tokens_per_second": 74067.59701698349,
+        "tokens_per_sample": 512,
+        "p10_ms": 6.875941064208746,
+        "p90_ms": 6.995061691850424
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          0.11562583316117525,
+          0.111585458740592,
+          0.11287708301097155,
+          0.10938941594213247,
+          0.11108220834285021
+        ],
+        "n": 5,
+        "median_ms": 111.585458740592,
+        "tokens_per_second": 573.5514351272582,
+        "tokens_per_sample": 64,
+        "p10_ms": 110.06653290241957,
+        "p90_ms": 114.52633310109377
+      },
+      "decode_effective_gbps": 225.6,
+      "training_b4_seq128": {
+        "samples_s": [
+          0.04311637580394745,
+          0.04573729168623686,
+          0.04404270835220814,
+          0.04625795781612396,
+          0.04337554145604372,
+          0.043228041380643845,
+          0.043714333325624466,
+          0.044587958604097366,
+          0.046002999879419804,
+          0.04524058289825916
+        ],
+        "n": 10,
+        "median_ms": 44.31533347815275,
+        "tokens_per_second": 11553.563063051608,
+        "tokens_per_sample": 512,
+        "p10_ms": 43.216874822974205,
+        "p90_ms": 46.02849567309022,
+        "loss_first": 9.1835,
+        "loss_last": 2.0389,
+        "peak_metal_mib": 6186.8
+      }
+    },
+    "fp16": {
+      "stored_weight_mib": 187.54,
+      "relative_rms_logit_error_vs_fp32": 0.001981,
+      "prefill_512": {
+        "samples_s": [
+          0.00730083417147398,
+          0.00522099994122982,
+          0.005168125033378601,
+          0.0052431244403123856,
+          0.005217708647251129,
+          0.0052820416167378426,
+          0.005492875352501869,
+          0.005290208384394646,
+          0.005197083577513695,
+          0.005190208554267883
+        ],
+        "n": 10,
+        "median_ms": 5.232062190771103,
+        "tokens_per_second": 97858.16401477852,
+        "tokens_per_sample": 512,
+        "p10_ms": 5.188000202178955,
+        "p90_ms": 5.67367123439908
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          0.06276979111135006,
+          0.06316954083740711,
+          0.06706204079091549,
+          0.06304887495934963,
+          0.06635208241641521
+        ],
+        "n": 5,
+        "median_ms": 63.16954083740711,
+        "tokens_per_second": 1013.146512568936,
+        "tokens_per_sample": 64,
+        "p10_ms": 62.88142465054988,
+        "p90_ms": 66.77805744111538
+      },
+      "decode_effective_gbps": 199.2,
+      "training_b4_seq128": {
+        "samples_s": [
+          0.034026917070150375,
+          0.033900124952197075,
+          0.033805208280682564,
+          0.03367608226835728,
+          0.03408058267086744,
+          0.034763542003929615,
+          0.03324741777032614,
+          0.03561437502503395,
+          0.03351379185914993,
+          0.03683591727167368
+        ],
+        "n": 10,
+        "median_ms": 33.963521011173725,
+        "tokens_per_second": 15074.997666807165,
+        "tokens_per_sample": 512,
+        "p10_ms": 33.48715445026755,
+        "p90_ms": 35.736529249697924,
+        "loss_first": 9.1837,
+        "loss_last": 2.0372,
+        "peak_metal_mib": 6186.8
+      }
+    },
+    "mxfp8": {
+      "stored_weight_mib": 96.72,
+      "relative_rms_logit_error_vs_fp32": 0.085986,
+      "prefill_512": {
+        "samples_s": [
+          0.0061531662940979,
+          0.006135083734989166,
+          0.006179207935929298,
+          0.006096875295042992,
+          0.006234542466700077,
+          0.006084540858864784,
+          0.005599916912615299,
+          0.005570833571255207,
+          0.005577584728598595,
+          0.0055596670135855675
+        ],
+        "n": 10,
+        "median_ms": 6.090708076953888,
+        "tokens_per_second": 84062.47574683694,
+        "tokens_per_sample": 512,
+        "p10_ms": 5.569716915488243,
+        "p90_ms": 6.184741389006376
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          0.04309829231351614,
+          0.04335583280771971,
+          0.043205250054597855,
+          0.044078292325139046,
+          0.04346999991685152
+        ],
+        "n": 5,
+        "median_ms": 43.35583280771971,
+        "tokens_per_second": 1476.156628886264,
+        "tokens_per_sample": 64,
+        "p10_ms": 43.141075409948826,
+        "p90_ms": 43.834975361824036
+      },
+      "decode_effective_gbps": 149.7,
+      "training_b4_seq128": {
+        "samples_s": [
+          0.047598833218216896,
+          0.04698445834219456,
+          0.048432666808366776,
+          0.04742395877838135,
+          0.04715824965387583,
+          0.04779662564396858,
+          0.04775558318942785,
+          0.04794999957084656,
+          0.04884029179811478,
+          0.049868582747876644
+        ],
+        "n": 10,
+        "median_ms": 47.77610441669822,
+        "tokens_per_second": 10716.654408119783,
+        "tokens_per_sample": 512,
+        "p10_ms": 47.1408705227077,
+        "p90_ms": 48.94312089309096,
+        "loss_first": 9.1841,
+        "loss_last": 2.0484,
+        "peak_metal_mib": 6186.8
+      }
+    },
+    "mxfp4": {
+      "stored_weight_mib": 49.84,
+      "relative_rms_logit_error_vs_fp32": 0.399006,
+      "prefill_512": {
+        "samples_s": [
+          0.006010374985635281,
+          0.005878125317394733,
+          0.006022334098815918,
+          0.005902417004108429,
+          0.005955374799668789,
+          0.006185791455209255,
+          0.005963541567325592,
+          0.0059151677414774895,
+          0.005895792506635189,
+          0.006019875407218933
+        ],
+        "n": 10,
+        "median_ms": 5.9594581834971905,
+        "tokens_per_second": 85913.85059430737,
+        "tokens_per_sample": 512,
+        "p10_ms": 5.8940257877111435,
+        "p90_ms": 6.038679834455252
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          0.03419208340346813,
+          0.03422308340668678,
+          0.034194208681583405,
+          0.034217958338558674,
+          0.034166375175118446
+        ],
+        "n": 5,
+        "median_ms": 34.194208681583405,
+        "tokens_per_second": 1871.6619704806808,
+        "tokens_per_sample": 64,
+        "p10_ms": 34.17665846645832,
+        "p90_ms": 34.22103337943554
+      },
+      "decode_effective_gbps": 97.8,
+      "training_b4_seq128": {
+        "samples_s": [
+          0.04595575015991926,
+          0.04672033432871103,
+          0.04739554226398468,
+          0.046837832778692245,
+          0.04667724948376417,
+          0.047967707738280296,
+          0.04839966632425785,
+          0.048081125132739544,
+          0.04803354199975729,
+          0.050324457697570324
+        ],
+        "n": 10,
+        "median_ms": 47.68162500113249,
+        "tokens_per_second": 10737.889071268848,
+        "tokens_per_sample": 512,
+        "p10_ms": 46.60509955137968,
+        "p90_ms": 48.5921454615891,
+        "loss_first": 9.1796,
+        "loss_last": 2.0875,
+        "peak_metal_mib": 6186.8
+      }
+    },
+    "nvfp4": {
+      "stored_weight_mib": 52.77,
+      "relative_rms_logit_error_vs_fp32": 0.295852,
+      "prefill_512": {
+        "samples_s": [
+          0.008146916516125202,
+          0.0079348748549819,
+          0.008564874529838562,
+          0.01012749969959259,
+          0.00809445884078741,
+          0.007672666572034359,
+          0.00801137462258339,
+          0.007608208805322647,
+          0.007627250626683235,
+          0.007707207463681698
+        ],
+        "n": 10,
+        "median_ms": 7.973124738782644,
+        "tokens_per_second": 64215.72680401503,
+        "tokens_per_sample": 512,
+        "p10_ms": 7.625346444547176,
+        "p90_ms": 8.721137046813965
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          0.03548987489193678,
+          0.04027337487787008,
+          0.03559087496250868,
+          0.03536108322441578,
+          0.03541766665875912
+        ],
+        "n": 5,
+        "median_ms": 35.48987489193678,
+        "tokens_per_second": 1803.3312372859523,
+        "tokens_per_sample": 64,
+        "p10_ms": 35.383716598153114,
+        "p90_ms": 38.40037491172552
+      },
+      "decode_effective_gbps": 99.8,
+      "training_b4_seq128": {
+        "samples_s": [
+          0.05409920774400234,
+          0.05204549990594387,
+          0.05258050002157688,
+          0.05177766643464565,
+          0.05277645867317915,
+          0.051210750825703144,
+          0.05252137500792742,
+          0.051906333304941654,
+          0.05231733340770006,
+          0.05601970851421356
+        ],
+        "n": 10,
+        "median_ms": 52.41935420781374,
+        "tokens_per_second": 9767.384732940494,
+        "tokens_per_sample": 512,
+        "p10_ms": 51.7209748737514,
+        "p90_ms": 54.291257821023464,
+        "loss_first": 9.1767,
+        "loss_last": 2.0213,
+        "peak_metal_mib": 6186.8
+      }
+    }
+  },
+  "qwen_1_7b": {
+    "fp16": {
+      "parameters": 1720574976,
+      "weights_sha256": "ae5873244abebe53cd348a8c811cc52d578611d69aa33bd08b649bd43317ce22",
+      "stored_weight_gib": 3.205,
+      "inference_peak_metal_gib": 4.955,
+      "relative_rms_logit_error_vs_fp32": 0.004494,
+      "prefill_512": {
+        "samples_s": [
+          0.06899783294647932,
+          0.06989583373069763,
+          0.07001158315688372,
+          0.06920075044035912,
+          0.06958616618067026,
+          0.07063154224306345,
+          0.0700789587572217,
+          0.06933887489140034,
+          0.06996970903128386,
+          0.07005433272570372
+        ],
+        "n": 10,
+        "median_ms": 69.93277138099074,
+        "tokens_per_second": 7321.3171720400715,
+        "tokens_per_sample": 512,
+        "p10_ms": 69.18045869097114,
+        "p90_ms": 70.13421710580587
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          0.8543150825425982,
+          0.8527669170871377,
+          0.8469817908480763,
+          0.8504421664401889,
+          0.8923894157633185
+        ],
+        "n": 5,
+        "median_ms": 852.7669170871377,
+        "tokens_per_second": 75.0498157440368,
+        "tokens_per_sample": 64,
+        "p10_ms": 848.3659410849214,
+        "p90_ms": 877.1596824750304
+      },
+      "decode_effective_weight_bw_gbps": 258.3,
+      "training": {
+        "mode": "full",
+        "batch": 4,
+        "sequence": 128,
+        "trainable_parameters": 1720574976,
+        "samples_s": [
+          2.98954283259809,
+          0.703702375292778,
+          0.6219406668096781,
+          0.6347109572961926,
+          0.6585842920467257,
+          0.853488290682435,
+          0.695928500033915,
+          0.6676759580150247,
+          0.6938372924923897,
+          5.056965459138155
+        ],
+        "n": 10,
+        "median_ms": 694.8828962631524,
+        "tokens_per_second": 736.8147967857097,
+        "tokens_per_sample": 512,
+        "p10_ms": 633.4339282475412,
+        "p90_ms": 3196.285095252096,
+        "loss_first": 12.2982,
+        "loss_last": 0.0038,
+        "peak_metal_gib": 31.549
+      },
+      "decode_m5pro_307gbps_efficiency_pct": 84.1
+    },
+    "mxfp8": {
+      "parameters": 1720574976,
+      "weights_sha256": "ae5873244abebe53cd348a8c811cc52d578611d69aa33bd08b649bd43317ce22",
+      "stored_weight_gib": 1.653,
+      "inference_peak_metal_gib": 2.555,
+      "relative_rms_logit_error_vs_fp32": 0.274878,
+      "prefill_512": {
+        "samples_s": [
+          0.07316291704773903,
+          0.07418995816260576,
+          0.07545354217290878,
+          0.07583900075405836,
+          0.07642283290624619,
+          0.07753012422472239,
+          0.07781420834362507,
+          0.07811854127794504,
+          0.0783224580809474,
+          0.07852162513881922
+        ],
+        "n": 10,
+        "median_ms": 76.97647856548429,
+        "tokens_per_second": 6651.38246827489,
+        "tokens_per_sample": 512,
+        "p10_ms": 74.08725405111909,
+        "p90_ms": 78.34237478673458
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          0.5031159585341811,
+          0.501359417103231,
+          0.5016461247578263,
+          0.5022400412708521,
+          0.504651416093111
+        ],
+        "n": 5,
+        "median_ms": 502.2400412708521,
+        "tokens_per_second": 127.42910708205673,
+        "tokens_per_sample": 64,
+        "p10_ms": 501.4741001650691,
+        "p90_ms": 504.03723306953907
+      },
+      "decode_effective_weight_bw_gbps": 226.1,
+      "training": {
+        "mode": "full",
+        "batch": 4,
+        "sequence": 128,
+        "trainable_parameters": 1720574976,
+        "samples_s": [
+          0.8822881253436208,
+          0.8490722076967359,
+          0.8512033754959702,
+          0.8578121662139893,
+          0.8503171252086759,
+          0.8452180000022054,
+          0.8704115422442555,
+          0.9041023747995496,
+          0.8830540832132101,
+          5.642917166464031
+        ],
+        "n": 10,
+        "median_ms": 864.1118542291224,
+        "tokens_per_second": 592.5158849449615,
+        "tokens_per_sample": 512,
+        "p10_ms": 848.6867869272828,
+        "p90_ms": 1377.983853965996,
+        "loss_first": 12.2952,
+        "loss_last": 0.004,
+        "peak_metal_gib": 31.483
+      },
+      "decode_m5pro_307gbps_efficiency_pct": 73.6
+    },
+    "mxfp4": {
+      "parameters": 1720574976,
+      "weights_sha256": "ae5873244abebe53cd348a8c811cc52d578611d69aa33bd08b649bd43317ce22",
+      "stored_weight_gib": 0.851,
+      "inference_peak_metal_gib": 1.893,
+      "relative_rms_logit_error_vs_fp32": 0.871316,
+      "prefill_512": {
+        "samples_s": [
+          0.07185583375394344,
+          0.0734124593436718,
+          0.07445891667157412,
+          0.07549424935132265,
+          0.07586558349430561,
+          0.07660562451928854,
+          0.07720483373850584,
+          0.07775283325463533,
+          0.07780725043267012,
+          0.07812083326280117
+        ],
+        "n": 10,
+        "median_ms": 76.23560400679708,
+        "tokens_per_second": 6716.022082731196,
+        "tokens_per_sample": 512,
+        "p10_ms": 73.25679678469896,
+        "p90_ms": 77.83860871568322
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          0.2995285829529166,
+          0.30620537512004375,
+          0.3024361664429307,
+          0.2899076249450445,
+          0.28853916749358177
+        ],
+        "n": 5,
+        "median_ms": 299.5285829529166,
+        "tokens_per_second": 213.66909083952186,
+        "tokens_per_sample": 64,
+        "p10_ms": 289.08655047416687,
+        "p90_ms": 304.69769164919853
+      },
+      "decode_effective_weight_bw_gbps": 195.3,
+      "training": {
+        "mode": "full",
+        "batch": 4,
+        "sequence": 128,
+        "trainable_parameters": 1720574976,
+        "samples_s": [
+          0.8366937087848783,
+          0.8402691250666976,
+          0.8351345835253596,
+          0.8274615844711661,
+          0.8488864172250032,
+          0.8435950409621,
+          0.8466614997014403,
+          0.8510171668604016,
+          0.8524554995819926,
+          3.802215499803424
+        ],
+        "n": 10,
+        "median_ms": 845.1282703317702,
+        "tokens_per_second": 605.8251959776535,
+        "tokens_per_sample": 512,
+        "p10_ms": 834.3672836199403,
+        "p90_ms": 1147.4314996041346,
+        "loss_first": 12.3291,
+        "loss_last": 0.0046,
+        "peak_metal_gib": 31.479
+      },
+      "decode_m5pro_307gbps_efficiency_pct": 63.6
+    },
+    "nvfp4": {
+      "parameters": 1720574976,
+      "weights_sha256": "ae5873244abebe53cd348a8c811cc52d578611d69aa33bd08b649bd43317ce22",
+      "stored_weight_gib": 0.902,
+      "inference_peak_metal_gib": 1.905,
+      "relative_rms_logit_error_vs_fp32": 0.818575,
+      "prefill_512": {
+        "samples_s": [
+          0.08085508272051811,
+          0.08115187473595142,
+          0.08128595817834139,
+          0.08196037542074919,
+          0.08213966619223356,
+          0.08387012500315905,
+          0.08466666750609875,
+          0.0842045834288001,
+          0.0857385415583849,
+          0.08572062477469444
+        ],
+        "n": 10,
+        "median_ms": 83.0048955976963,
+        "tokens_per_second": 6168.310872668695,
+        "tokens_per_sample": 512,
+        "p10_ms": 81.12219553440809,
+        "p90_ms": 85.72241645306349
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          0.3030973747372627,
+          0.3103411654010415,
+          0.30283245723694563,
+          0.3068025838583708,
+          0.3116228748112917
+        ],
+        "n": 5,
+        "median_ms": 306.8025838583708,
+        "tokens_per_second": 208.60319751917183,
+        "tokens_per_sample": 64,
+        "p10_ms": 302.93842423707247,
+        "p90_ms": 311.1101910471916
+      },
+      "decode_effective_weight_bw_gbps": 201.9,
+      "training": {
+        "mode": "full",
+        "batch": 4,
+        "sequence": 128,
+        "trainable_parameters": 1720574976,
+        "samples_s": [
+          0.9253214579075575,
+          0.8957112906500697,
+          0.9126571249216795,
+          0.9068476250395179,
+          0.9377443324774504,
+          0.917696375399828,
+          0.9214660422876477,
+          0.9760090000927448,
+          0.9191383747383952,
+          4.336216249503195
+        ],
+        "n": 10,
+        "median_ms": 920.3022085130215,
+        "tokens_per_second": 556.3389887190036,
+        "tokens_per_sample": 512,
+        "p10_ms": 905.7339916005731,
+        "p90_ms": 1312.0297250337887,
+        "loss_first": 12.3184,
+        "loss_last": 0.005,
+        "peak_metal_gib": 31.457
+      },
+      "decode_m5pro_307gbps_efficiency_pct": 65.7
+    }
+  },
+  "qwen_8b": {
+    "fp16": {
+      "parameters": 8190735360,
+      "weights_sha256": "a834d6e27967e5fd2f7f32af92ec2173b8dda4676567f92a6d7c719a48784ad0",
+      "stored_weight_gib": 15.256,
+      "inference_peak_metal_gib": 23.694,
+      "relative_rms_logit_error_vs_fp32": 0.007126,
+      "prefill_512": {
+        "samples_s": [
+          0.3424884993582964,
+          0.35124379117041826,
+          0.3521282905712724,
+          0.3571205409243703,
+          0.360366209410131,
+          0.3600738327950239,
+          0.35991637501865625,
+          0.36348962504416704,
+          0.3673425419256091,
+          0.36560050025582314
+        ],
+        "n": 10,
+        "median_ms": 359.9951039068401,
+        "tokens_per_second": 1422.2415650755515,
+        "tokens_per_sample": 512,
+        "p10_ms": 350.3682619892061,
+        "p90_ms": 365.77470442280173
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          3.6381158335134387,
+          3.685314708389342,
+          3.5927632078528404,
+          3.58736583404243,
+          3.5372727504000068
+        ],
+        "n": 5,
+        "median_ms": 3592.7632078528404,
+        "tokens_per_second": 17.81358700737993,
+        "tokens_per_sample": 64,
+        "p10_ms": 3557.309983856976,
+        "p90_ms": 3666.4351584389806
+      },
+      "decode_effective_weight_bw_gbps": 291.8,
+      "decode_m5pro_307gbps_efficiency_pct": 95.0
+    },
+    "mxfp8": {
+      "parameters": 8190735360,
+      "weights_sha256": "a834d6e27967e5fd2f7f32af92ec2173b8dda4676567f92a6d7c719a48784ad0",
+      "stored_weight_gib": 7.867,
+      "inference_peak_metal_gib": 12.217,
+      "relative_rms_logit_error_vs_fp32": 0.413394,
+      "prefill_512": {
+        "samples_s": [
+          0.3494097087532282,
+          0.35222720913589,
+          0.3582839583978057,
+          0.36144508235156536,
+          0.3618891667574644,
+          0.36547462455928326,
+          0.36945504136383533,
+          0.3723029177635908,
+          0.3765843752771616,
+          0.3772271256893873
+        ],
+        "n": 10,
+        "median_ms": 363.68189565837383,
+        "tokens_per_second": 1407.823722083074,
+        "tokens_per_sample": 512,
+        "p10_ms": 351.9454590976238,
+        "p90_ms": 376.64865031838417
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          1.9934471668675542,
+          1.9466382497921586,
+          1.94945895858109,
+          1.954770083539188,
+          2.0885008750483394
+        ],
+        "n": 5,
+        "median_ms": 1954.770083539188,
+        "tokens_per_second": 32.74042330549969,
+        "tokens_per_sample": 64,
+        "p10_ms": 1947.7665333077312,
+        "p90_ms": 2050.4793917760253
+      },
+      "decode_effective_weight_bw_gbps": 276.6,
+      "training": {
+        "mode": "qlora",
+        "batch": 2,
+        "sequence": 128,
+        "trainable_parameters": 43955200,
+        "samples_s": [
+          0.994119375012815,
+          0.9969178754836321,
+          1.0018215831369162,
+          1.0066099585965276,
+          1.006231582723558
+        ],
+        "n": 5,
+        "median_ms": 1001.8215831369162,
+        "tokens_per_second": 255.5345226226906,
+        "tokens_per_sample": 256,
+        "p10_ms": 995.2387752011418,
+        "p90_ms": 1006.4586082473397,
+        "loss_first": 12.8001,
+        "loss_last": 4.6704,
+        "peak_metal_gib": 11.344
+      },
+      "decode_m5pro_307gbps_efficiency_pct": 90.0
+    },
+    "mxfp4": {
+      "parameters": 8190735360,
+      "weights_sha256": "a834d6e27967e5fd2f7f32af92ec2173b8dda4676567f92a6d7c719a48784ad0",
+      "stored_weight_gib": 4.053,
+      "inference_peak_metal_gib": 7.53,
+      "relative_rms_logit_error_vs_fp32": 1.130935,
+      "prefill_512": {
+        "samples_s": [
+          0.3441187497228384,
+          0.3497228743508458,
+          0.35481466725468636,
+          0.35800854209810495,
+          0.36070216726511717,
+          0.36464362498372793,
+          0.36701379250735044,
+          0.3723617922514677,
+          0.37273775041103363,
+          0.3795608337968588
+        ],
+        "n": 10,
+        "median_ms": 362.67289612442255,
+        "tokens_per_second": 1411.7404566795851,
+        "tokens_per_sample": 512,
+        "p10_ms": 349.1624618880451,
+        "p90_ms": 373.42005874961615
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          1.0806211661547422,
+          1.0643217079341412,
+          1.0411813342943788,
+          1.0439259996637702,
+          1.053696708753705
+        ],
+        "n": 5,
+        "median_ms": 1053.696708753705,
+        "tokens_per_second": 60.73854029182471,
+        "tokens_per_sample": 64,
+        "p10_ms": 1042.2792004421353,
+        "p90_ms": 1074.1013828665018
+      },
+      "decode_effective_weight_bw_gbps": 264.3,
+      "training": {
+        "mode": "qlora",
+        "batch": 2,
+        "sequence": 128,
+        "trainable_parameters": 43955200,
+        "samples_s": [
+          0.9680344993248582,
+          0.970625082962215,
+          0.9715893752872944,
+          0.9764797082170844,
+          0.9799025421962142
+        ],
+        "n": 5,
+        "median_ms": 971.5893752872944,
+        "tokens_per_second": 263.485796069252,
+        "tokens_per_sample": 256,
+        "p10_ms": 969.0707327798009,
+        "p90_ms": 978.5334086045623,
+        "loss_first": 12.7201,
+        "loss_last": 4.5461,
+        "peak_metal_gib": 7.53
+      },
+      "decode_m5pro_307gbps_efficiency_pct": 86.0
+    },
+    "nvfp4": {
+      "parameters": 8190735360,
+      "weights_sha256": "a834d6e27967e5fd2f7f32af92ec2173b8dda4676567f92a6d7c719a48784ad0",
+      "stored_weight_gib": 4.291,
+      "inference_peak_metal_gib": 7.769,
+      "relative_rms_logit_error_vs_fp32": 1.037832,
+      "prefill_512": {
+        "samples_s": [
+          0.37009858433157206,
+          0.38199941720813513,
+          0.38789124973118305,
+          0.3941973326727748,
+          0.396418041549623,
+          0.3981794584542513,
+          0.4005167093127966,
+          0.4050351660698652,
+          0.40896400064229965,
+          0.41048299986869097
+        ],
+        "n": 10,
+        "median_ms": 397.29875000193715,
+        "tokens_per_second": 1288.7027708934488,
+        "tokens_per_sample": 512,
+        "p10_ms": 380.8093339204788,
+        "p90_ms": 409.1159005649388
+      },
+      "decode_64_pipelined": {
+        "samples_s": [
+          1.0947689153254032,
+          1.1016802499070764,
+          1.1023060837760568,
+          1.089554624632001,
+          1.082142791710794
+        ],
+        "n": 5,
+        "median_ms": 1094.7689153254032,
+        "tokens_per_second": 58.45982572584917,
+        "tokens_per_sample": 64,
+        "p10_ms": 1085.1075248792768,
+        "p90_ms": 1102.0557502284646
+      },
+      "decode_effective_weight_bw_gbps": 269.4,
+      "training": {
+        "mode": "qlora",
+        "batch": 2,
+        "sequence": 128,
+        "trainable_parameters": 43955200,
+        "samples_s": [
+          0.9950526664033532,
+          0.9821462081745267,
+          0.9914742084220052,
+          1.0119715826585889,
+          1.0231758747249842
+        ],
+        "n": 5,
+        "median_ms": 995.0526664033532,
+        "tokens_per_second": 257.27281443837484,
+        "tokens_per_sample": 256,
+        "p10_ms": 985.8774082735181,
+        "p90_ms": 1018.694157898426,
+        "loss_first": 12.6595,
+        "loss_last": 4.5277,
+        "peak_metal_gib": 7.769
+      },
+      "decode_m5pro_307gbps_efficiency_pct": 87.7
+    }
+  }
+}
